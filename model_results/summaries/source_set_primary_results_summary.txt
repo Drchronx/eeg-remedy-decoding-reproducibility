@@ -1,0 +1,15 @@
+method_name: stage4_stage10_strict_cv_blend
+evaluation_mode: trainfold_weight_threshold_selection
+decoded_file_accuracy_mean: 0.7475528927241256
+raw_file_accuracy_mean: 0.5858250189072107
+file_auc_mean: 0.6447348781560492
+pair_accuracy_mean: 0.759811379664321
+decoded_file_accuracy_global: 0.7480106100795756
+raw_file_accuracy_global: 0.5862068965517241
+file_auc_global: 0.6394517617921873
+pair_accuracy_global: 0.76
+stage4_weight_mean: 0.8
+stage10_weight_mean: 0.2
+threshold_mean: 0.508
+stage4_weight_candidates: 0.60|0.65|0.70|0.75|0.80
+threshold_candidates: 0.49|0.50|0.51

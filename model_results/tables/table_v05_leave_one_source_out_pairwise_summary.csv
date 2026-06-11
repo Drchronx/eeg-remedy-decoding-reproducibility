@@ -1,0 +1,203 @@
+source_set,source_group,n_files,has_pair,pair_correct,heldout_source_group,heldout_source_label
+AIRW/1.set/775ea1fd,AIRW,2,1,1.0,AIRW,AIRW
+AIRW/10.set/d1f588ff,AIRW,2,1,1.0,AIRW,AIRW
+AIRW/11.set/a699fe67,AIRW,2,1,0.0,AIRW,AIRW
+AIRW/12.set/483a8ef5,AIRW,2,1,1.0,AIRW,AIRW
+AIRW/14.set/1dc94c7f,AIRW,2,1,1.0,AIRW,AIRW
+AIRW/15.set/3f8e8b06,AIRW,2,1,1.0,AIRW,AIRW
+AIRW/16.set/df3d6e81,AIRW,2,1,0.0,AIRW,AIRW
+AIRW/17.set/d89243a9,AIRW,2,1,1.0,AIRW,AIRW
+AIRW/19.set/108d6a37,AIRW,2,1,1.0,AIRW,AIRW
+AIRW/2.set/a6b1b2ba,AIRW,2,1,0.0,AIRW,AIRW
+AIRW/20.set/f36bafc1,AIRW,2,1,1.0,AIRW,AIRW
+AIRW/23.set/97dfcddd,AIRW,2,1,0.0,AIRW,AIRW
+AIRW/24.set/7efb8f4c,AIRW,2,1,0.0,AIRW,AIRW
+AIRW/25.set/3163f4e0,AIRW,2,1,1.0,AIRW,AIRW
+AIRW/26.set/e88619fb,AIRW,2,1,0.0,AIRW,AIRW
+AIRW/28.set/dae478ca,AIRW,2,1,0.0,AIRW,AIRW
+AIRW/29.set/67d4aaba,AIRW,2,1,1.0,AIRW,AIRW
+AIRW/3.set/8fab9448,AIRW,2,1,1.0,AIRW,AIRW
+AIRW/30.set/7419e068,AIRW,2,1,1.0,AIRW,AIRW
+AIRW/5.set/bb9f6272,AIRW,2,1,1.0,AIRW,AIRW
+AIRW/6.set/71264d50,AIRW,2,1,1.0,AIRW,AIRW
+AIRW/7.set/4a9b995d,AIRW,2,1,0.0,AIRW,AIRW
+AIRW/8.set/6351646f,AIRW,2,1,0.0,AIRW,AIRW
+AIRW/9.set/fe6afc81,AIRW,2,1,0.0,AIRW,AIRW
+情感信念/1.set/3e400d08,情感信念,1,0,,情感信念,Emotion belief
+情感信念/10.set/b3a4fa1a,情感信念,1,0,,情感信念,Emotion belief
+情感信念/11.set/b2c08bc4,情感信念,1,0,,情感信念,Emotion belief
+情感信念/13.set/2db9e6b9,情感信念,1,0,,情感信念,Emotion belief
+情感信念/15.set/5e63a7b2,情感信念,1,0,,情感信念,Emotion belief
+情感信念/16.set/63696090,情感信念,1,0,,情感信念,Emotion belief
+情感信念/17.set/fffbd5d0,情感信念,1,0,,情感信念,Emotion belief
+情感信念/19.set/0a79463b,情感信念,1,0,,情感信念,Emotion belief
+情感信念/2.set/8c1caa92,情感信念,1,0,,情感信念,Emotion belief
+情感信念/4.set/b8983adb,情感信念,1,0,,情感信念,Emotion belief
+情感信念/5.set/637e26ee,情感信念,1,0,,情感信念,Emotion belief
+情感信念/7.set/9a26563a,情感信念,1,0,,情感信念,Emotion belief
+情感信念/8.set/d2f2af71,情感信念,1,0,,情感信念,Emotion belief
+情感信念/10.set/815fd075,情感信念,1,0,,情感信念,Emotion belief
+情感信念/11.set/024ee061,情感信念,1,0,,情感信念,Emotion belief
+情感信念/12.set/811f172e,情感信念,1,0,,情感信念,Emotion belief
+情感信念/13.set/ebacee7d,情感信念,1,0,,情感信念,Emotion belief
+情感信念/15.set/5a133c51,情感信念,1,0,,情感信念,Emotion belief
+情感信念/16.set/df62b47b,情感信念,1,0,,情感信念,Emotion belief
+情感信念/17.set/e05dc22c,情感信念,1,0,,情感信念,Emotion belief
+情感信念/18.set/de5842ac,情感信念,1,0,,情感信念,Emotion belief
+情感信念/2.set/0efd72e5,情感信念,1,0,,情感信念,Emotion belief
+情感信念/5.set/fa1a01e3,情感信念,1,0,,情感信念,Emotion belief
+情感信念/6.set/8d53eef0,情感信念,1,0,,情感信念,Emotion belief
+情感信念/7.set/52c2a543,情感信念,1,0,,情感信念,Emotion belief
+情感信念/8.set/1281d945,情感信念,1,0,,情感信念,Emotion belief
+情感信念/9.set/2072482c,情感信念,1,0,,情感信念,Emotion belief
+旅游服务失败/10.set/7600b689,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/11.set/8552bd33,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/12.set/f11349bc,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/13.set/aab4fab9,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/14.set/198a667f,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/15.set/f28ffb68,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/16.set/cdfb898b,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/18.set/5dacd79b,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/19.set/7c6a751b,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/2.set/d7fbdc1d,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/20.set/d94be277,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/21.set/4d9fba58,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/23.set/a052d967,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/24.set/060a7254,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/25.set/383af3b7,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/3.set/f6791331,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/4.set/b0251afe,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/5.set/8599196f,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/6.set/9675736f,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/7.set/7f321f59,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/8.set/dabc586d,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/9.set/cd31c287,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/1.set/e8a86dc8,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/10.set/3613fa34,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/11.set/7d916742,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/12.set/9aa00f3b,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/13.set/aecdfeb5,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/15.set/9090e397,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/16.set/febc59f0,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/17.set/7a085389,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/18.set/35dadbc5,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/19.set/565cbe80,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/2.set/6271c460,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/20.set/2ab8eabe,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/21.set/2225af25,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/22.set/608a27ed,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/23.set/406f1592,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/24.set/846f49d7,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/25.set/9a0dae2e,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/3.set/dbf16990,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/4.set/8408b2da,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/5.set/e1091b2e,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/6.set/46784593,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/7.set/044e8292,旅游服务失败,2,1,0.0,旅游服务失败,Travel failure
+旅游服务失败/8.set/c9a56c29,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+旅游服务失败/9.set/f64930ef,旅游服务失败,2,1,1.0,旅游服务失败,Travel failure
+服务失败/1.set/a498d453,服务失败,2,1,1.0,服务失败,Service failure
+服务失败/10.set/e0f269ad,服务失败,2,1,0.0,服务失败,Service failure
+服务失败/11.set/119cb386,服务失败,2,1,0.0,服务失败,Service failure
+服务失败/13.set/ea93b68a,服务失败,2,1,0.0,服务失败,Service failure
+服务失败/14.set/1d9641da,服务失败,2,1,1.0,服务失败,Service failure
+服务失败/15.set/8ec12e69,服务失败,2,1,0.0,服务失败,Service failure
+服务失败/16.set/09ca53e0,服务失败,2,1,1.0,服务失败,Service failure
+服务失败/17.set/e07d6058,服务失败,2,1,0.0,服务失败,Service failure
+服务失败/18.set/1ab614fd,服务失败,2,1,0.0,服务失败,Service failure
+服务失败/19.set/45b73f24,服务失败,2,1,0.0,服务失败,Service failure
+服务失败/2.set/df5a3d71,服务失败,2,1,1.0,服务失败,Service failure
+服务失败/20.set/41cfc96a,服务失败,2,1,0.0,服务失败,Service failure
+服务失败/21.set/acb16a24,服务失败,2,1,1.0,服务失败,Service failure
+服务失败/22.set/162b64af,服务失败,2,1,1.0,服务失败,Service failure
+服务失败/23.set/f02b2f9c,服务失败,2,1,0.0,服务失败,Service failure
+服务失败/24.set/720c043e,服务失败,2,1,0.0,服务失败,Service failure
+服务失败/25.set/ca61a5a1,服务失败,2,1,0.0,服务失败,Service failure
+服务失败/3.set/5bb1ab53,服务失败,2,1,1.0,服务失败,Service failure
+服务失败/4.set/4ddafe43,服务失败,2,1,1.0,服务失败,Service failure
+服务失败/5.set/027362d2,服务失败,2,1,1.0,服务失败,Service failure
+服务失败/6.set/e2dd4fbc,服务失败,2,1,0.0,服务失败,Service failure
+服务失败/7.set/8acada70,服务失败,2,1,0.0,服务失败,Service failure
+服务失败/8.set/1b4eb1ca,服务失败,2,1,1.0,服务失败,Service failure
+服务失败/9.set/d7f662d1,服务失败,2,1,1.0,服务失败,Service failure
+服务视角/1.set/ac0e853e,服务视角,2,1,0.0,服务视角,Service perspective
+服务视角/10.set/722728d5,服务视角,2,1,1.0,服务视角,Service perspective
+服务视角/11.set/9e45eef5,服务视角,2,1,1.0,服务视角,Service perspective
+服务视角/13.set/bbbf159f,服务视角,2,1,0.0,服务视角,Service perspective
+服务视角/15.set/5c760e44,服务视角,2,1,0.0,服务视角,Service perspective
+服务视角/16.set/9254813b,服务视角,2,1,0.0,服务视角,Service perspective
+服务视角/17.set/12397ede,服务视角,2,1,0.0,服务视角,Service perspective
+服务视角/18.set/06c55899,服务视角,2,1,1.0,服务视角,Service perspective
+服务视角/19.set/c151676c,服务视角,2,1,0.0,服务视角,Service perspective
+服务视角/2.set/b2089842,服务视角,2,1,0.0,服务视角,Service perspective
+服务视角/21.set/441d46f0,服务视角,2,1,0.0,服务视角,Service perspective
+服务视角/23.set/37ec3dc0,服务视角,2,1,1.0,服务视角,Service perspective
+服务视角/4.set/e92b8263,服务视角,2,1,0.0,服务视角,Service perspective
+服务视角/6.set/2c0fcaca,服务视角,2,1,1.0,服务视角,Service perspective
+服务视角/8.set/d56fe4a1,服务视角,2,1,1.0,服务视角,Service perspective
+服务视角/1.set/01f15336,服务视角,2,1,1.0,服务视角,Service perspective
+服务视角/10.set/acdae803,服务视角,2,1,0.0,服务视角,Service perspective
+服务视角/11.set/911164b8,服务视角,2,1,0.0,服务视角,Service perspective
+服务视角/12.set/87eb7b78,服务视角,2,1,1.0,服务视角,Service perspective
+服务视角/13.set/0f244720,服务视角,2,1,0.0,服务视角,Service perspective
+服务视角/15.set/16fd96e4,服务视角,2,1,0.0,服务视角,Service perspective
+服务视角/17.set/b416efa7,服务视角,2,1,1.0,服务视角,Service perspective
+服务视角/18.set/e32c54a7,服务视角,2,1,0.0,服务视角,Service perspective
+服务视角/19.set/13e867bd,服务视角,2,1,0.0,服务视角,Service perspective
+服务视角/2.set/7539cd58,服务视角,2,1,0.0,服务视角,Service perspective
+服务视角/21.set/f14b942f,服务视角,2,1,1.0,服务视角,Service perspective
+服务视角/22.set/ef822a1f,服务视角,2,1,1.0,服务视角,Service perspective
+服务视角/23.set/14fd6102,服务视角,2,1,1.0,服务视角,Service perspective
+服务视角/3.set/dd028a3a,服务视角,2,1,1.0,服务视角,Service perspective
+服务视角/4.set/515b831d,服务视角,2,1,1.0,服务视角,Service perspective
+服务视角/5.set/71686fc2,服务视角,2,1,0.0,服务视角,Service perspective
+服务视角/6.set/525bad16,服务视角,2,1,1.0,服务视角,Service perspective
+服务视角/7.set/f5ea7f7f,服务视角,2,1,1.0,服务视角,Service perspective
+服务视角/8.set/b1ec5e55,服务视角,2,1,1.0,服务视角,Service perspective
+道歉感激/1.set/0e7aabf8,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/10.set/328d6baa,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/11.set/036a9197,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/12.set/2ebb4dc4,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/13.set/cf8457c6,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/14.set/77cc4f51,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/15.set/579f6771,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/16.set/f654bd5b,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/17.set/a3759b48,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/18.set/d29fb77e,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/19.set/6406eb4b,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/2.set/d98540a9,道歉感激,2,1,0.0,道歉感激,Apology / gratitude
+道歉感激/20.set/e9b87c47,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/21.set/17b9f715,道歉感激,2,1,0.0,道歉感激,Apology / gratitude
+道歉感激/22.set/f4e2f32f,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/23.set/962b7463,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/26.set/eb294389,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/28.set/ea65a4ee,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/29.set/0327a8dd,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/5.set/ad0551b8,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/6.set/c9ebc5ff,道歉感激,2,1,0.0,道歉感激,Apology / gratitude
+道歉感激/8.set/f0a42242,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/9.set/ff367bcd,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/1.set/61d34a1c,道歉感激,2,1,0.0,道歉感激,Apology / gratitude
+道歉感激/11.set/209874ea,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/12.set/dcd3ac8c,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/13.set/86e5de4e,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/14.set/6cf430fc,道歉感激,2,1,0.0,道歉感激,Apology / gratitude
+道歉感激/15.set/6e817d2c,道歉感激,2,1,0.0,道歉感激,Apology / gratitude
+道歉感激/16.set/22b6975d,道歉感激,2,1,0.0,道歉感激,Apology / gratitude
+道歉感激/17.set/d999d44a,道歉感激,2,1,0.0,道歉感激,Apology / gratitude
+道歉感激/19.set/2d4f581d,道歉感激,2,1,0.0,道歉感激,Apology / gratitude
+道歉感激/2.set/52a0582d,道歉感激,2,1,0.0,道歉感激,Apology / gratitude
+道歉感激/20.set/2aee7b91,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/21.set/ca7a3a0b,道歉感激,2,1,0.0,道歉感激,Apology / gratitude
+道歉感激/22.set/ca9ab238,道歉感激,2,1,0.0,道歉感激,Apology / gratitude
+道歉感激/23.set/863503e0,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/25.set/796de8a4,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/26.set/0236a4db,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/27.set/caff8583,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/28.set/fa1e95fe,道歉感激,2,1,0.0,道歉感激,Apology / gratitude
+道歉感激/29.set/83c48e0c,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/4.set/0845409f,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/5.set/8854ba28,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/6.set/eedf0846,道歉感激,2,1,1.0,道歉感激,Apology / gratitude
+道歉感激/8.set/9bdc7e2a,道歉感激,2,1,0.0,道歉感激,Apology / gratitude
+道歉感激/9.set/ca723e75,道歉感激,2,1,1.0,道歉感激,Apology / gratitude

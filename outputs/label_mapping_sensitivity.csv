@@ -1,0 +1,5 @@
+analysis,n_files,n_paired_source_sets,decoded_file_accuracy,file_auc,pair_accuracy,note
+all_source_set_predictions,377,175,0.748011,0.639452,0.76,All mapped files retained
+paired_source_sets_only,350,175,0.76,0.64098,0.76,Single-label source sets excluded
+exclude_service_perspective,309,141,0.796117,0.668245,0.815603,Service-perspective source group excluded
+direct_task_language_remedy_sources_only,190,95,0.821053,0.668255,0.821053,"Only AIRW, service-failure, and apology-gratitude sources retained"

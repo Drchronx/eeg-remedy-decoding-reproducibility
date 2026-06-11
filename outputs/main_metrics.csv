@@ -1,0 +1,6 @@
+analysis,n_files,n_paired_source_sets,decoded_file_accuracy,file_auc,pair_accuracy,note
+source_set_primary,377,175,0.748011,0.639452,0.76,Primary source-set paired decoding result.
+source_set_no_single_auxiliary,377,175,0.724138,0.638439,0.737143,Ablation without single-label auxiliary files.
+source_set_fast_base,377,175,0.718833,0.636694,0.725714,Shorter/fast source-set rerun.
+participant_key_audit,377,175,0.665782,0.607087,0.674286,"Subject-key isolation audit; supplemental, not primary."
+leave_one_source_audit,377,175,0.586207,0.560396,0.588571,Cross-source transfer audit.
