@@ -1,4 +1,4 @@
-﻿method_key,method,metric,observed,null,p_one_sided
+method_key,method,metric,observed,null,p_one_sided
 file_prior,File-prior paired decode,decoded_file_accuracy,0.7188328912466844,label permutation over files,0.0001999600079984003
 file_prior,File-prior paired decode,file_auc,0.6328661488235956,label permutation over files,0.0001999600079984003
 file_prior,File-prior paired decode,pair_accuracy,0.7371428571428571,exact binomial test against chance=.5 over paired source_sets,1.316571141965764e-10

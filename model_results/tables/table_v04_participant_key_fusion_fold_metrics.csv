@@ -1,4 +1,4 @@
-﻿fold,raw_file_accuracy,decoded_file_accuracy,file_auc,pair_accuracy,method_name,selected_weight_erp,selected_weight_eegnet,selected_threshold,tune_raw_file_accuracy,tune_decoded_file_accuracy,tune_file_auc,tune_pair_accuracy
+fold,raw_file_accuracy,decoded_file_accuracy,file_auc,pair_accuracy,method_name,selected_weight_erp,selected_weight_eegnet,selected_threshold,tune_raw_file_accuracy,tune_decoded_file_accuracy,tune_file_auc,tune_pair_accuracy
 1,0.5333333333333333,0.6533333333333333,0.5810810810810811,0.6388888888888888,erp_window_mean_logreg_l2_balanced,,,,,,,
 2,0.5131578947368421,0.5131578947368421,0.5346260387811634,0.5142857142857142,erp_window_mean_logreg_l2_balanced,,,,,,,
 3,0.5263157894736842,0.6052631578947368,0.5588642659279778,0.6111111111111112,erp_window_mean_logreg_l2_balanced,,,,,,,

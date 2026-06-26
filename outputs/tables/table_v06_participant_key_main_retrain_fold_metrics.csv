@@ -1,4 +1,4 @@
-﻿fold,raw_file_accuracy,decoded_file_accuracy,file_auc,pair_accuracy,method_name,selected_weight_file_prior,selected_weight_pairwise,selected_threshold,tune_decoded_file_accuracy,tune_file_auc
+fold,raw_file_accuracy,decoded_file_accuracy,file_auc,pair_accuracy,method_name,selected_weight_file_prior,selected_weight_pairwise,selected_threshold,tune_decoded_file_accuracy,tune_file_auc
 1,0.5263157894736842,0.5394736842105263,0.5422437673130194,0.5555555555555556,participant_key_file_prior_top3_auc_weighted,,,,,
 2,0.4868421052631579,0.5921052631578947,0.546398891966759,0.625,participant_key_file_prior_top3_auc_weighted,,,,,
 3,0.48,0.48,0.5725462304409673,0.4857142857142857,participant_key_file_prior_top3_auc_weighted,,,,,

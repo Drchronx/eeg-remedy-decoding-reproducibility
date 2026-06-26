@@ -1,19 +1,19 @@
-﻿source_group,source_subset,original_markers,original_condition,mapped_label,construct_rationale
-AIRW,AIRW,3|4,emotional-task failure conditions across stance explanations,情感补救,task content centers on emotional communication and affective expectations
-AIRW,AIRW,1|2,mechanical-task failure conditions across stance explanations,认知补救,task content centers on functional/mechanical performance expectations
-情感信念,真实情感,1|2,AI emotions are real belief-priming conditions,情感补救,mental-model cue increases attribution of affective/social capacity to AI
-情感信念,虚假情感,3|4,AI emotions are fake belief-priming conditions,认知补救,mental-model cue frames AI as functional/non-emotional system
-旅游服务失败,xl (hedonic),2,high-anthropomorphism chatbot explanation in hedonic service,情感补救,anthropomorphic/social-presence cue in hedonic service context
-旅游服务失败,xl (hedonic),1,low-anthropomorphism chatbot explanation in hedonic service,认知补救,"lower social cue, more functional/competence-oriented framing"
-旅游服务失败,sy (utilitarian),4,high-anthropomorphism chatbot explanation in utilitarian service,情感补救,anthropomorphic/social-presence cue retained within utilitarian service
-旅游服务失败,sy (utilitarian),3,low-anthropomorphism chatbot explanation in utilitarian service,认知补救,functional/competence-oriented chatbot framing
-服务失败,服务失败,2|4|6,humorous self-deprecation across user/AI/environment failure attribution,情感补救,humor and self-deprecation operate as affective relief and relationship-repair cues
-服务失败,服务失败,1|3|5,rational explanation across user/AI/environment failure attribution,认知补救,rational causal explanation emphasizes problem attribution and cognitive appraisal
-服务视角,高严重性,12,recovery-perspective condition designated as affective in severe failures,情感补救,source processing rule groups this condition as emotional relief/relationship repair
-服务视角,高严重性,11,recovery-perspective condition designated as cognitive in severe failures,认知补救,source processing rule groups this condition as cognitive appraisal/problem framing
-服务视角,低严重性,14,recovery-perspective condition designated as affective in minor failures,情感补救,source processing rule groups this condition as emotional relief/relationship repair
-服务视角,低严重性,13,recovery-perspective condition designated as cognitive in minor failures,认知补救,source processing rule groups this condition as cognitive appraisal/problem framing
-道歉感激,DQ (apology),2,humorous language style under apology strategy,情感补救,humor provides affective social cue within apology recovery
-道歉感激,DQ (apology),1,rational language style under apology strategy,认知补救,rational style emphasizes reasoned evaluation of recovery message
-道歉感激,GJ (gratitude),4,humorous language style under gratitude strategy,情感补救,humor plus gratitude supports positive affect and social presence
-道歉感激,GJ (gratitude),3,rational language style under gratitude strategy,认知补救,rational style emphasizes reasoned evaluation of recovery message
+source_group,source_subset,original_markers,original_condition,mapped_label,construct_rationale
+AIRW,AIRW,3|4,emotional-task failure conditions across stance explanations,affective_remediation,task content centers on emotional communication and affective expectations
+AIRW,AIRW,1|2,mechanical-task failure conditions across stance explanations,cognitive_remediation,task content centers on functional/mechanical performance expectations
+emotion_belief,real_emotion,1|2,AI emotions are real belief-priming conditions,affective_remediation,mental-model cue increases attribution of affective/social capacity to AI
+emotion_belief,fake_emotion,3|4,AI emotions are fake belief-priming conditions,cognitive_remediation,mental-model cue frames AI as functional/non-emotional system
+travel_service_failure,xl (hedonic),2,high-anthropomorphism chatbot explanation in hedonic service,affective_remediation,anthropomorphic/social-presence cue in hedonic service context
+travel_service_failure,xl (hedonic),1,low-anthropomorphism chatbot explanation in hedonic service,cognitive_remediation,"lower social cue, more functional/competence-oriented framing"
+travel_service_failure,sy (utilitarian),4,high-anthropomorphism chatbot explanation in utilitarian service,affective_remediation,anthropomorphic/social-presence cue retained within utilitarian service
+travel_service_failure,sy (utilitarian),3,low-anthropomorphism chatbot explanation in utilitarian service,cognitive_remediation,functional/competence-oriented chatbot framing
+service_failure,service_failure,2|4|6,deidentified_path/environment_failure_attribution_4cf82e1e,affective_remediation,humor and self-deprecation operate as affective relief and relationship-repair cues
+service_failure,service_failure,1|3|5,deidentified_path/environment_failure_attribution_91fb6a81,cognitive_remediation,rational causal explanation emphasizes problem attribution and cognitive appraisal
+service_perspective,high_severity,12,recovery-perspective condition designated as affective in severe failures,affective_remediation,source processing rule groups this condition as emotional relief/relationship repair
+service_perspective,high_severity,11,recovery-perspective condition designated as cognitive in severe failures,cognitive_remediation,source processing rule groups this condition as cognitive appraisal/problem framing
+service_perspective,low_severity,14,recovery-perspective condition designated as affective in minor failures,affective_remediation,source processing rule groups this condition as emotional relief/relationship repair
+service_perspective,low_severity,13,recovery-perspective condition designated as cognitive in minor failures,cognitive_remediation,source processing rule groups this condition as cognitive appraisal/problem framing
+apology_gratitude,DQ (apology),2,humorous language style under apology strategy,affective_remediation,humor provides affective social cue within apology recovery
+apology_gratitude,DQ (apology),1,rational language style under apology strategy,cognitive_remediation,rational style emphasizes reasoned evaluation of recovery message
+apology_gratitude,GJ (gratitude),4,humorous language style under gratitude strategy,affective_remediation,humor plus gratitude supports positive affect and social presence
+apology_gratitude,GJ (gratitude),3,rational language style under gratitude strategy,cognitive_remediation,rational style emphasizes reasoned evaluation of recovery message

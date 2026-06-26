@@ -1,4 +1,4 @@
-﻿analysis,metric,pooled_value,source_fold_mean,source_fold_sd,source_fold_ci_low,source_fold_ci_high,n_source_folds,n_files,n_pairs
+analysis,metric,pooled_value,source_fold_mean,source_fold_sd,source_fold_ci_low,source_fold_ci_high,n_source_folds,n_files,n_pairs
 leave_one_source_group_out_erp_logreg,decoded_file_accuracy,0.5862068965517241,0.5680075889951005,0.08565876243519654,0.47811423082622195,0.6579009471639791,6,377,175
 leave_one_source_group_out_erp_logreg,raw_file_accuracy,0.5225464190981433,0.5123847694078144,0.06227438168556899,0.44703181381449253,0.5777377250011363,6,377,175
 leave_one_source_group_out_erp_logreg,file_auc,0.5603962625239222,0.562125888501312,0.0733636998730178,0.4851354071799346,0.6391163698226894,6,377,175

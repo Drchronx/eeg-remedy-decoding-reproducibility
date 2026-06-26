@@ -1,4 +1,4 @@
-﻿comparison,baseline,metric,baseline_value,strict_value,strict_minus_baseline,baseline_only_correct_n,strict_only_correct_n,mcnemar_exact_p_two_sided
+comparison,baseline,metric,baseline_value,strict_value,strict_minus_baseline,baseline_only_correct_n,strict_only_correct_n,mcnemar_exact_p_two_sided
 strict_fusion_vs_file_prior,File-prior paired decode,decoded_file_accuracy,0.7188328912466844,0.7480106100795756,0.02917771883289122,12,1,0.00341796875
 strict_fusion_vs_file_prior,File-prior paired decode,pair_accuracy,0.7371428571428571,0.76,0.02285714285714291,4,0,0.125
 strict_fusion_vs_pairwise_eegnet,Pairwise EEGNet,decoded_file_accuracy,0.7188328912466844,0.7480106100795756,0.02917771883289122,24,13,0.09887174959294498

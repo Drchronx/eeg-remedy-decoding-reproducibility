@@ -121,11 +121,18 @@ def metric_row(name: str, rows: list[dict[str, str]], note: str) -> dict[str, ob
     }
 
 
+def group_by(rows: list[dict[str, str]], column: str) -> dict[str, list[dict[str, str]]]:
+    grouped: dict[str, list[dict[str, str]]] = defaultdict(list)
+    for row in rows:
+        grouped[row[column]].append(row)
+    return grouped
+
+
 def build_main_metrics() -> list[dict[str, object]]:
     notes = {
         "source_set_primary": "Primary source-set paired decoding result.",
         "source_set_no_single_auxiliary": "Ablation without single-label auxiliary files.",
-        "source_set_fast_base": "Shorter/fast source-set rerun.",
+        "source_set_fast_base": "Shorter source-set rerun.",
         "participant_key_audit": "Subject-key isolation audit; supplemental, not primary.",
         "leave_one_source_audit": "Cross-source transfer audit.",
     }
@@ -145,11 +152,11 @@ def build_label_sensitivity() -> list[dict[str, object]]:
     scenarios = [
         ("all_source_set_predictions", "All mapped files retained", lambda r: True),
         ("paired_source_sets_only", "Single-label source sets excluded", lambda r: r["source_set"] in paired_source_sets),
-        ("exclude_service_perspective", "Service-perspective source group excluded", lambda r: r["source_group"] != "服务视角"),
+        ("exclude_service_perspective", "Service-perspective source group excluded", lambda r: r["source_group"] != "service_perspective"),
         (
             "direct_task_language_remedy_sources_only",
             "Only AIRW, service-failure, and apology-gratitude sources retained",
-            lambda r: r["source_group"] in {"AIRW", "服务失败", "道歉感激"},
+            lambda r: r["source_group"] in {"AIRW", "service_failure", "apology_gratitude"},
         ),
     ]
     out = []
@@ -157,13 +164,6 @@ def build_label_sensitivity() -> list[dict[str, object]]:
         subset = [r for r in rows if keep(r)]
         out.append(metric_row(name, subset, rule))
     return out
-
-
-def group_by(rows: list[dict[str, str]], column: str) -> dict[str, list[dict[str, str]]]:
-    grouped: dict[str, list[dict[str, str]]] = defaultdict(list)
-    for row in rows:
-        grouped[row[column]].append(row)
-    return grouped
 
 
 def copy_reference_outputs() -> None:

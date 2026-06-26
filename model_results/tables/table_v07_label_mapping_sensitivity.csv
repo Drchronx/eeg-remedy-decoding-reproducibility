@@ -1,5 +1,5 @@
-﻿analysis_set,sensitivity_rule,n_files,n_paired_source_sets,decoded_file_accuracy,file_auc,pair_accuracy,interpretation
+analysis_set,sensitivity_rule,n_files,n_paired_source_sets,decoded_file_accuracy,file_auc,pair_accuracy,interpretation
 Full source-set strict protocol,All mapped files retained,377,175,74.80%,0.6395,76.00%,Reference out-of-fold prediction set for the main source-set protocol.
 Paired source sets only,Single-label source sets excluded,350,175,76.00%,0.6410,76.00%,Checks whether the result depends on auxiliary single-label files.
 Exclude service-perspective source,Most rule-dependent source group removed,309,141,79.61%,0.6682,81.56%,Conservative check for the source group whose mapping relies most on processing rules.
-Explicit language/task/remedy sources only,"Emotion-belief, travel-failure, and service-perspective sources excluded",190,95,82.11%,0.6683,82.11%,"Strictest descriptive subset retaining direct task, language-style, and remedy-strategy contrasts."
+deidentified_path/remedy_sources_only_8d7bda06,"Emotion-belief, travel-failure, and service-perspective sources excluded",190,95,82.11%,0.6683,82.11%,"Strictest descriptive subset retaining direct task, language-style, and remedy-strategy contrasts."

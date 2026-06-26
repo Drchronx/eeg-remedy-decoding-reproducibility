@@ -1,3 +1,3 @@
-﻿comparison,n_files,fusion_decoded_accuracy,comparison_decoded_accuracy,accuracy_difference,a_correct_b_wrong,a_wrong_b_correct,discordant_n,mcnemar_exact_p
+comparison,n_files,fusion_decoded_accuracy,comparison_decoded_accuracy,accuracy_difference,a_correct_b_wrong,a_wrong_b_correct,discordant_n,mcnemar_exact_p
 participant_key fusion vs erp_window_mean_logreg_l2_balanced,377,0.5809018567639257,0.6392572944297082,-0.05835543766578255,32,54,86,0.02298259190715704
 participant_key fusion vs eegnet_compact,377,0.5809018567639257,0.6419098143236074,-0.06100795755968169,19,42,61,0.004444019471066869
